@@ -16,7 +16,7 @@ days_left = (target - today).days
 WIDTH = 56
 line = "=" * WIDTH
 print(line)
-print("INTRODUCTION CARD".center(WIDTH))
+print("PROFILE CARD".center(WIDTH))
 print(line)
 print(f"Name  : {NAME}")
 print(f"About : {TAGLINE}")
